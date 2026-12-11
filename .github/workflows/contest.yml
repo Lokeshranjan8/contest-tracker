@@ -24,7 +24,7 @@ jobs:
       - name: Build and push Docker Backend image
         uses: docker/build-push-action@v7
         with:
-          context: [./server]
+          context: ./server
           file: ./server/Dockerfile
           push: true
           tags: ${{ vars.DOCKERHUB_USERNAME }}/contest-backend:latest
