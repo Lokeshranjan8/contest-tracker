@@ -21,10 +21,3 @@ jobs:
         with:
           username: ${{ vars.DOCKERHUB_USERNAME }}
           password: ${{ secrets.DOCKERHUB_TOKEN }}
-
-  deploy:
-    needs: [test,build]
-    runs-on: ubuntu-latest
-    steps:
-      - name: deploy the code
-        run: echo "deploy the following code"
