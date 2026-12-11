@@ -9,9 +9,25 @@ on:
     branches:
       - main
 
+
 jobs:
-  Say-Job-1:
+  code:
     runs-on: ubuntu-latest
     steps:
-      - name: Say Hello
-        run: echo "Hello, World!"
+      - name: clone the repo
+        run: echo "cloning the repo...."
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Build using the docker
+        run: echo "building using docker"
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: test the code 
+        run: echo "test the existing code"
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: deploy the code
+        run: echo "deploy the following code"
