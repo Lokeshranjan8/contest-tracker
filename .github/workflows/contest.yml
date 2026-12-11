@@ -31,3 +31,5 @@ jobs:
     steps:
       - name: deploy the code
         run: echo "deploy the following code"
+      - name: deploy the code #2
+        run: echo "deploying the other method"
